@@ -1,0 +1,33 @@
+# ---- SECRETS - never commit these ----------------------------------------
+# credentials.json is your Google OAuth client (client_id + client_secret).
+# token.json is a live access/refresh token for your mailbox.
+# Anyone with these can read your Gmail. Keep them local.
+credentials.json
+token.json
+client_secret*.json
+
+# ---- personal data --------------------------------------------------------
+# Your actual job list and the resume watermark.
+jobs.xlsx
+jobs.xlsx.bak
+jobs.xlsx.tmp
+.job_tracker_state.json
+
+# Real saved alert emails contain your name and per-recipient tracking links.
+samples/*_real*.html
+
+# ---- python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ---- misc -----------------------------------------------------------------
+tracker.log
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

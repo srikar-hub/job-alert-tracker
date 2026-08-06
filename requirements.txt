@@ -1,0 +1,10 @@
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.2.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+openpyxl>=3.1.0
+
+# Not imported by job_tracker.py - openpyxl does all the Excel work, because it
+# appends rows in place and leaves your manual edits untouched. Kept here for
+# ad-hoc analysis of jobs.xlsx (pd.read_excel("jobs.xlsx", sheet_name=None)).
+pandas>=2.2.0
