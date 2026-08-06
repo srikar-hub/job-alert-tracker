@@ -81,7 +81,7 @@ and waits for a keypress so you can read it. Close `jobs.xlsx` in Excel first.
 Equivalent from a terminal:
 
 ```powershell
-cd C:\Users\koppu\Desktop\Application_Tracker
+cd C:\path\to\Application_Tracker
 python job_tracker.py
 ```
 
@@ -109,7 +109,7 @@ GUI route:
    - Action: **Start a program**
    - Program/script: `C:\Path\To\python.exe`  (find it with `where python`)
    - Add arguments: `job_tracker.py`
-   - **Start in:** `C:\Users\koppu\Desktop\Application_Tracker`  ← don't skip this
+   - **Start in:** `C:\path\to\Application_Tracker`  ← don't skip this
 5. **Conditions** tab: untick *Start the task only if the computer is on AC power*
    if you're on a laptop.
 6. **Settings** tab: tick *Run task as soon as possible after a scheduled start is
@@ -120,7 +120,7 @@ Same thing from an admin PowerShell, in one command:
 
 ```powershell
 $py  = (Get-Command python).Source
-$dir = "C:\Users\koppu\Desktop\Application_Tracker"
+$dir = "C:\path\to\Application_Tracker"
 $action  = New-ScheduledTaskAction -Execute $py -Argument "job_tracker.py" -WorkingDirectory $dir
 $trigger = New-ScheduledTaskTrigger -Once -At (Get-Date) `
              -RepetitionInterval (New-TimeSpan -Minutes 15) `
@@ -393,7 +393,7 @@ SUMMARY
   New jobs added      : 4
   Duplicates skipped  : 11
   Today's sheet       : 2026-08-06
-  Workbook            : C:\Users\koppu\Desktop\Application_Tracker\jobs.xlsx
+  Workbook            : C:\path\to\Application_Tracker\jobs.xlsx
   Known IDs (all days): 213
   Per platform        :
       Naukri       found  12   new   3
